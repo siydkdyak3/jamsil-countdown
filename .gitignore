@@ -1,0 +1,4 @@
+# API 키 같은 비밀 정보는 GitHub 에 올리지 않기
+.streamlit/secrets.toml
+__pycache__/
+.DS_Store
